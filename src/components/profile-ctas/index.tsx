@@ -6,7 +6,7 @@ const ProfileCtas = () => (
   <div className={styles.wrapper}>
     <div className={styles.ctaButtons}>
       <a
-        href="/vanessaBau-resume.pdf"
+        href="/VanessaBautista_AI_Eng.pdf"
         target="_blank"
         rel="noreferrer"
         className={clsx(styles.ctaBtn, styles.ctaBtnPrimary)}
